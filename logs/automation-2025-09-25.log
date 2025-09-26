@@ -1,0 +1,34 @@
+19:47:43.978 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:29)oggger - click on my account
+19:47:44.681 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:32)oggger - click on Login
+19:47:45.453 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:36)oggger - Enter email
+19:47:45.836 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:39)oggger - Enter password
+19:47:48.784 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:42)oggger - click on Login
+19:47:58.885 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:77)oggger - ************ Finished TC003_LoginDDT ****************
+19:47:58.893 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:24)oggger - ************ Starting TC003_LoginDDT ****************
+19:48:09.322 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:24)oggger - ************ Starting TC003_LoginDDT ****************
+19:48:19.641 [main] INFO  testCases.TC003_LoginDDT.verify_loginDDT(TC003_LoginDDT.java:24)oggger - ************ Starting TC003_LoginDDT ****************
+19:48:46.989 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:16)oggger - ************ Starting TC001 AccountRegistrationTest ****************
+19:48:47.403 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - Clicked on my account link
+19:48:49.710 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:23)oggger - Clicked on my registration link
+19:48:49.711 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:28)oggger - Providing customer details
+19:48:53.645 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:40)oggger - Validating expected message
+19:48:53.776 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:55)oggger - "************ Finished TC001 AccountRegistrationTest ****************"
+19:49:09.244 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:16)oggger - ************ Starting TC002_LoginTest ****************
+19:49:09.576 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:21)oggger - click on my account
+19:49:10.369 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:24)oggger - click on Login
+19:49:10.593 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:28)oggger - Enter email
+19:49:10.820 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:31)oggger - Enter password
+19:49:12.056 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:34)oggger - click on Login
+19:49:13.390 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:41)oggger - Login Successful
+19:49:13.391 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:48)oggger - ************ Finished TC002_LoginTest ****************
+20:17:52.267 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:16)oggger - ************ Starting TC001 AccountRegistrationTest ****************
+20:17:52.767 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:20)oggger - Clicked on my account link
+20:17:56.041 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:23)oggger - Clicked on my registration link
+20:17:56.052 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:28)oggger - Providing customer details
+20:18:06.184 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:40)oggger - Validating expected message
+20:18:07.535 [main] INFO  testCases.TC001_AccountRegistrationTest.verify_account_registration(TC001_AccountRegistrationTest.java:55)oggger - "************ Finished TC001 AccountRegistrationTest ****************"
+20:18:15.632 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:16)oggger - ************ Starting TC002_LoginTest ****************
+20:18:16.063 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:21)oggger - click on my account
+20:18:16.727 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:24)oggger - click on Login
+20:18:17.395 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:28)oggger - Enter email
+20:18:17.606 [main] INFO  testCases.TC002_LoginTest.verify_login(TC002_LoginTest.java:31)oggger - Enter password
